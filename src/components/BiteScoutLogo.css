@@ -1,0 +1,32 @@
+.bs-logo {
+  display: inline-block;
+  line-height: 0;
+}
+
+.bs-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.bs-logo .bs-logo-dark {
+  display: none;
+}
+
+[data-theme="dark"] .bs-logo .bs-logo-light {
+  display: none;
+}
+
+[data-theme="dark"] .bs-logo .bs-logo-dark {
+  display: block;
+}
+
+.bs-logo.bs-logo-on-dark .bs-logo-light {
+  display: none;
+}
+
+.bs-logo.bs-logo-on-dark .bs-logo-dark {
+  display: block;
+}

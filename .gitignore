@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+.firebase
+*.local
+.DS_Store
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+BITESCOUT.zip
+BITESCOUT-full-code.md
+.cloud-attachments
+.freebuff
